@@ -1,6 +1,7 @@
 ## Vimrc Don'ts
 
 **Never set `set excr`**
+
 For project specific `.vimrc` files, you'll need to configure vim to read `.vimrc` file in current directory.
 `set excr` enables this, and it's recommended that you use this in conjunction with `set secure`. Unfortunately,
 `set secure` is useless because of the following:
