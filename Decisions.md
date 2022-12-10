@@ -10,3 +10,4 @@ For project specific `.vimrc` files, you'll need to configure vim to read `.vimr
 An example of how this could be dangerous is if you git clone a project with a malicious `.vimrc` file. The system will
 think that you own this file even though you didn't author it.
 
+Open [issue](https://github.com/vim/vim/issues/1015).
